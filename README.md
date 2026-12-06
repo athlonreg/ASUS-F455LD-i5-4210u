@@ -1,3 +1,13 @@
+## OpenCore 1.0.8 升级记录
+
+- 本次分支：`update/opencore-1.0.8-tahoe-26.7.3`，目标系统写作 macOS Tahoe 26.7.3；Haswell-ULT 平台尚未完成适配验证，不能视为 Tahoe 可用承诺。
+- 引导升级至 OpenCore 1.0.8 RELEASE，补齐配置字段与 `HideVerbose`，移除旧 ApfsDriverLoader，修正 UIScale 与 BlessOverride。
+- 更新 Lilu 1.7.2、WhateverGreen 1.7.1、AppleALC 1.9.8；FakeSMC、FakePCIID、ApplePS2SmartTouchPad、ATH9KFixup 和 RealtekRTL8111 按原配置保留。
+- 原 EFI 备份：`Backup/EFI-master-4b54fc4ed728.zip`，SHA-256 `54f9ee4cd1232c367ff91abdf0aa4dabe9578f7b29f3a92675f1ccb396f5f5ff`。
+- 配置 SHA-256：`0823f9761f9e745219a2a4c81ddf7b89f3395442ff9100f9e7ac57b72cf0258c`。
+- OpenCore 1.0.8 `ocvalidate` 结果为 `No issues found.`；启用路径和 Kext 文件检查通过。
+- AppleHDA、HD 4400、NVIDIA 820M 与 Atheros 无线在 Tahoe 下均未验证。
+
 ### Laptop Configuration
 
 ```

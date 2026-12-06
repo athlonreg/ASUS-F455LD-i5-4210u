@@ -1,4 +1,11 @@
 # Changelog
+- 2026-12-6
+  - 新增 `update/opencore-1.0.8-tahoe-26.7.3`，目标系统写作 macOS Tahoe 26.7.3；Haswell-ULT 平台尚未完成适配验证，不能视为 Tahoe 可用承诺。
+  - 升级 OpenCore 至 1.0.8 RELEASE，补齐配置字段与 HideVerbose，移除旧 ApfsDriverLoader，修正 UIScale 与 BlessOverride。
+  - 更新 Lilu 至 1.7.2、WhateverGreen 至 1.7.1、AppleALC 至 1.9.8。
+  - FakeSMC、FakePCIID、ApplePS2SmartTouchPad、ATH9KFixup、RealtekRTL8111 等旧平台专用驱动按原配置保留，未为 Tahoe 强行替换。
+  - 原 EFI 备份为 `Backup/EFI-master-4b54fc4ed728.zip`；核心配置通过 OpenCore 1.0.8 ocvalidate，启用路径与 Kext 文件检查通过。
+  - AppleHDA、HD 4400 与 NVIDIA 820M 在 Tahoe 下的功能未验证。
 - 2020.4.7
 
   - Update Lilu to 1.4.3
